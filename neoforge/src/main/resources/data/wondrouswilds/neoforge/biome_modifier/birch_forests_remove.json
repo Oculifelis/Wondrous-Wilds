@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": [
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest"
+  ],
+  "features": [
+    "minecraft:patch_grass_forest",
+    "minecraft:forest_flowers"
+  ],
+  "steps": [
+    "vegetal_decoration"
+  ]
+}
