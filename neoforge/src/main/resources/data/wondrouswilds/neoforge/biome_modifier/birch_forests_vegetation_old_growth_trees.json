@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:old_growth_birch_forest",
+  "features": "wondrouswilds:old_growth_birch_forest_trees",
+  "step": "vegetal_decoration"
+}
