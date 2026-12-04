@@ -26,7 +26,7 @@ public class VioletPatchFeature extends Feature<VioletPatchFeatureConfig> {
         int horizontalSpread = 12 + 1;
         int verticalSpread = 2 + 1;
 
-        int i = 0;
+        int placed = 0;
         BlockPos.MutableBlockPos mutablePos = new BlockPos.MutableBlockPos();
         for (int l = 0; l < 280; ++l) {
             mutablePos.setWithOffset(origin, random.nextInt(horizontalSpread) - random.nextInt(horizontalSpread), random.nextInt(verticalSpread) - random.nextInt(verticalSpread), random.nextInt(horizontalSpread) - random.nextInt(horizontalSpread));
@@ -39,12 +39,11 @@ public class VioletPatchFeature extends Feature<VioletPatchFeatureConfig> {
                 if (violetState.getBlock() instanceof VioletBlock) violetState = violetState.setValue(VioletBlock.VIOLETS, random.nextIntBetweenInclusive(VioletBlock.MIN_VIOLETS, VioletBlock.MAX_VIOLETS));
                 else continue;
 
-                world.setBlock(mutablePos, violetState, Block.UPDATE_CLIENTS);
+                if (world.setBlock(mutablePos, violetState, Block.UPDATE_CLIENTS)) placed++;
             }
 
-            ++i;
         }
 
-        return i > 0;
+        return placed > 0;
     }
 }
