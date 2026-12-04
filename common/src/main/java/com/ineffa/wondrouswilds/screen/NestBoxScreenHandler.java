@@ -46,7 +46,19 @@ public class NestBoxScreenHandler extends AbstractContainerMenu {
 
     @Override
     public ItemStack quickMoveStack(Player player, int index) {
-        return ItemStack.EMPTY;
+        if (index < 0 || index >= slots.size()) return ItemStack.EMPTY;
+        Slot source = slots.get(index);
+        if (!source.hasItem() || !source.mayPickup(player)) return ItemStack.EMPTY;
+        ItemStack stack = source.getItem();
+        ItemStack original = stack.copy();
+        boolean moved = index == 0
+                ? moveItemStackTo(stack, 1, slots.size(), true)
+                : moveItemStackTo(stack, 0, 1, false);
+        if (!moved) return ItemStack.EMPTY;
+        if (stack.isEmpty()) source.set(ItemStack.EMPTY);
+        else source.setChanged();
+        source.onTake(player, stack);
+        return original;
     }
 
     @Override

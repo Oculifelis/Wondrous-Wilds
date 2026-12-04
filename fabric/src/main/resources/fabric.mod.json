@@ -12,8 +12,8 @@
     "LudoCrypt"
   ],
   "contact": {
-    "homepage": "https://www.curseforge.com/minecraft/mc-mods/wondrous-wilds",
-    "sources": "https://github.com/NeffaDev/Wondrous-Wilds"
+    "homepage": "https://www.curseforge.com/projects/1822934",
+    "sources": "https://github.com/Oculifelis/Wondrous-Wilds"
   },
   "license": "${license}",
   "icon": "assets/wondrouswilds/wondrous_wilds_logo.png",
