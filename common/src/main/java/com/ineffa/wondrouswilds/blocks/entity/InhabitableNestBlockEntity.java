@@ -66,7 +66,7 @@ public interface InhabitableNestBlockEntity {
     default void readInhabitants(ValueInput in) {
         for (CompoundTag nbtCompound : in.listOrEmpty(INHABITANTS_KEY, CompoundTag.CODEC)) {
 
-            Inhabitant inhabitant = new Inhabitant(nbtCompound.getBooleanOr(IS_FRESH_KEY, false), nbtCompound.getCompoundOrEmpty(ENTITY_DATA_KEY), nbtCompound.getIntOr(CAPACITY_WEIGHT_KEY, 0), nbtCompound.getIntOr(MIN_OCCUPATION_TICKS_KEY, 0), nbtCompound.getIntOr(TICKS_IN_NEST_KEY, 0));
+            Inhabitant inhabitant = new Inhabitant(nbtCompound.getBooleanOr(IS_FRESH_KEY, false), nbtCompound.getCompoundOrEmpty(ENTITY_DATA_KEY), nbtCompound.getIntOr(CAPACITY_WEIGHT_KEY, 0), nbtCompound.getIntOr(TICKS_IN_NEST_KEY, 0), nbtCompound.getIntOr(MIN_OCCUPATION_TICKS_KEY, 0));
             this.getInhabitants().add(inhabitant);
         }
     }
@@ -241,13 +241,14 @@ public interface InhabitableNestBlockEntity {
                 if (inhabitantEntity instanceof FlyingAndWalkingAnimalEntity flyingEntity) flyingEntity.setFlying(true);
             }
 
+            if (!world.addFreshEntity(inhabitantEntity)) return false;
+
             if (inhabitantEntity instanceof WoodpeckerEntity woodpecker && woodpecker.isTame()) {
                 if (woodpecker.getMainHandItem().isEmpty() && world.getBlockEntity(nestPos) instanceof NestBoxBlockEntity nestBox && !nestBox.isEmpty()) {
-                    int slotToTakeFrom = 0;
-                    ItemStack nestBoxItem = nestBox.getItem(slotToTakeFrom);
+                    ItemStack nestBoxItem = nestBox.removeItemNoUpdate(0);
                     if (!nestBoxItem.isEmpty()) {
-                        woodpecker.setItemInHand(InteractionHand.MAIN_HAND, nestBoxItem.copy());
-                        nestBox.removeItemNoUpdate(slotToTakeFrom);
+                        woodpecker.setItemInHand(InteractionHand.MAIN_HAND, nestBoxItem);
+                        nestBox.setChanged();
                     }
                 }
             }
@@ -257,12 +258,9 @@ public interface InhabitableNestBlockEntity {
             world.playSound(null, nestPos, SoundEvents.BEEHIVE_EXIT, SoundSource.BLOCKS, 1.0F, 1.0F);
             world.gameEvent(GameEvent.BLOCK_CHANGE, nestPos, GameEvent.Context.of(inhabitantEntity, world.getBlockState(nestPos)));
 
-            if (world.addFreshEntity(inhabitantEntity)) {
-                if (releaseState == InhabitantReleaseState.RELEASE && inhabitantEntity instanceof WoodpeckerEntity woodpecker && woodpecker.isTame() && woodpecker.getRandom().nextInt(10) == 0 && world instanceof net.minecraft.server.level.ServerLevel serverLevel) woodpecker.spawnAtLocation(serverLevel, WondrousWildsItems.WOODPECKER_CREST_FEATHER);
+            if (releaseState == InhabitantReleaseState.RELEASE && inhabitantEntity instanceof WoodpeckerEntity woodpecker && woodpecker.isTame() && woodpecker.getRandom().nextInt(10) == 0 && world instanceof net.minecraft.server.level.ServerLevel serverLevel) woodpecker.spawnAtLocation(serverLevel, WondrousWildsItems.WOODPECKER_CREST_FEATHER);
 
-                return true;
-            }
-            else return false;
+            return true;
         }
         return false;
     }
