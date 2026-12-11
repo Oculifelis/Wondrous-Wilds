@@ -86,6 +86,5 @@
   "advancement.wondrouswilds.obtain_nest_box.title": "즐거운 우리 집",
   "advancement.wondrouswilds.obtain_nest_box.description": "둥지 상자를 만드세요.",
   "subtitles.wondrouswilds.entity.woodpecker.chirp": "딱따구리가 지저귐",
-  "subtitles.wondrouswilds.entity.woodpecker.drum": "딱따구리가 나무를 쫌",
-  "mod.wondrouswilds.warning.shaders": "경고: 현재 Wondrous Wilds(GeckoLib를 사용하는 다른 모드 포함)는 Iris 쉐이더 또는 옵티파인과 같은 쉐이더 모드에서 제대로 작동하지 않습니다. 충돌 가능성은 낮지만, 애니메이션이 완전히 손상되진 않았도 심각하게 손상됩니다. 이 문제는 Wondrous Wilds에 의해 발생하는 문제가 아닌, 앞에서 이야기한 쉐이더와 GeckoLib 사이에서 발생하는 문제입니다."
+  "subtitles.wondrouswilds.entity.woodpecker.drum": "딱따구리가 나무를 쫌"
 }
