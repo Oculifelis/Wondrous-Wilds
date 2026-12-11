@@ -87,12 +87,8 @@
   "advancement.wondrouswilds.obtain_nest_box.description": "Construct a Nest Box",
   "subtitles.wondrouswilds.entity.woodpecker.chirp": "Woodpecker chirps",
   "subtitles.wondrouswilds.entity.woodpecker.drum": "Woodpecker drums",
-  "mod.wondrouswilds.warning.shaders": "WARNING: Currently, Wondrous Wilds (and other mods using GeckoLib) will not work properly with shader mods such as Iris Shaders or OptiFine. You most likely won't crash, but animations will be severely if not completely broken. This is NOT an issue with Wondrous Wilds itself, but rather an issue between these shader mods and GeckoLib. You can disable this warning in the client settings of the mod's config",
 
   "text.autoconfig.wondrouswilds.title": "Wondrous Wilds Configuration",
-  "text.autoconfig.wondrouswilds.option.clientSettings": "Client Settings",
-  "text.autoconfig.wondrouswilds.option.clientSettings.showShadersWarning": "Show Shaders Warning",
-  "text.autoconfig.wondrouswilds.option.clientSettings.showShadersWarning.@Tooltip": "Whether to display a warning when joining a world while using Iris or OptiFine/OptiFabric",
   "text.autoconfig.wondrouswilds.option.mobSettings": "Mob Settings",
   "text.autoconfig.wondrouswilds.option.mobSettings.firefliesSpawnNaturally": "Fireflies Spawn Naturally",
   "text.autoconfig.wondrouswilds.option.mobSettings.firefliesSpawnNaturally.@Tooltip[0]": "Whether Fireflies are able to spawn naturally in the world",

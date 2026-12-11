@@ -15,9 +15,7 @@
     "ShapedRecipeAccessor",
     "ShapelessRecipeAccessor"
   ],
-  "client": [
-    "ClientPlayNetworkHandlerMixin"
-  ],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   }
