@@ -14,9 +14,7 @@
     "SaplingGeneratorMixin",
     "ShapedRecipeInvoker"
   ],
-  "client": [
-    "ClientPlayNetworkHandlerMixin"
-  ],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   }

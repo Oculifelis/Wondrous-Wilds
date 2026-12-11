@@ -9,15 +9,7 @@ import me.shedaniel.autoconfig.annotation.ConfigEntry;
 public class WondrousWildsConfig implements ConfigData {
 
     @ConfigEntry.Gui.CollapsibleObject
-    public ClientSettings clientSettings = new ClientSettings();
-
-    @ConfigEntry.Gui.CollapsibleObject
     public MobSettings mobSettings = new MobSettings();
-
-    public static class ClientSettings {
-        @ConfigEntry.Gui.Tooltip
-        public boolean showShadersWarning = true;
-    }
 
     public static class MobSettings {
         // Firefly
