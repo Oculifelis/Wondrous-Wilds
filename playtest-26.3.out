@@ -1,0 +1,3 @@
+script ..\WondrousWilds_26.3\build\playtest\playtest_26.3.txt: 671 lines, 60 blocks to place, 1 menus, 0 machines
+launch: C:/Program Files/Git/bin/bash.exe ..\_toolkit\hiddentest-26.3\run_hidden_client.sh ..\WondrousWilds_26.3 wondrouswilds playtest-wondrouswilds
+playtest wondrouswilds 1.1.7 MC 26.3: PASS (137 pass, 0 fail) -> ..\_handoff\playtests\wondrouswilds\1.1.7+26.3.json
