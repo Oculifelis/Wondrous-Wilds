@@ -1,0 +1,1209 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/MIles/.gradle/wrapper/dists/gradle-9.8.1-bin/a2l6ltp3k1vth6lwipzm5p2jp/gradle-9.8.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :buildSrc:extractPluginRequests UP-TO-DATE
+> Task :buildSrc:generatePluginAdapters UP-TO-DATE
+> Task :buildSrc:compileJava UP-TO-DATE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:compileGroovyPlugins UP-TO-DATE
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:processResources UP-TO-DATE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :fabric
+Fabric Loom: 1.16.3
+
+> Task :common:createMinecraftArtifacts UP-TO-DATE
+> Task :common:compileJava UP-TO-DATE
+> Task :neoforge:createMinecraftArtifacts UP-TO-DATE
+> Task :neoforge:compileJava UP-TO-DATE
+> Task :neoforge:processResources UP-TO-DATE
+> Task :neoforge:classes UP-TO-DATE
+> Task :neoforge:downloadAssets UP-TO-DATE
+> Task :neoforge:prepareClientRun UP-TO-DATE
+
+> Task :neoforge:runClient
+2026-12-11T15:03:19.095193Z main WARN Advanced terminal features are not available in this environment
+[10:03:19] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 277ms
+[10:03:19] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 11.0.16 (CLIENT in DEV)
+[10:03:19] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: ..\WondrousWilds_26.2\neoforge\runs\client
+[10:03:19] [main/WARN] [ne.ne.fm.lo.FMLConfig/CORE]: Configuration file ..\WondrousWilds_26.2\neoforge\runs\client\config\fml.toml is not correct. Correcting
+[10:03:19] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 123) in 42ms
+[10:03:19] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[10:03:19] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/11.0.16/42d3bfead0ba3aa89c7d45ac29115defc9967219/loader-11.0.16.jar
+[10:03:19] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/11.0.16/2d357375a7ea94a1ca86042d48fa4f719a552894/earlydisplay-11.0.16.jar
+[10:03:19] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[10:03:19] [ForkJoinPool.commonPool-worker-14/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[10:03:19] [ForkJoinPool.commonPool-worker-14/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates wondrouswilds%%..\WondrousWilds_26.2\neoforge\build\classes\java\main;wondrouswilds%%..\WondrousWilds_26.2\neoforge\build\resources\main from env
+[10:03:19] [ForkJoinPool.commonPool-worker-14/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[10:03:19] [ForkJoinPool.commonPool-worker-14/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Cloth Config v26.2 API 26.2.155 (cloth_config)
+		GeckoLib 5 5.5.6 (geckolib)
+		Hidden Test Kit (dev only) 1.0.0 (hiddentest)
+		Minecraft 26.2 (minecraft)
+		NeoForge 26.2.0.93 (neoforge)
+		Wondrous Wilds 1.1.7.6 (wondrouswilds)
+[10:03:20] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/5f66cc9f59b8efaa942155a3d5a30599bf6640dd/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=CLIENT
+[10:03:20] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[10:03:20] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar > net.neoforged.neoforge-coremods-26.2.0.93.jar
+[10:03:20] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+ - cloth_config (jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/me.shedaniel.cloth/cloth-config-neoforge/26.2.155/6ea13f34b0fcdcc9299b766efa199dcc7cb73878/cloth-config-neoforge-26.2.155.jar))
+ - geckolib (jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/com.geckolib/geckolib-neoforge-26.2/5.5.6/980aba8415e4d9593c03403e955e96a8b11117c6/geckolib-neoforge-26.2-5.5.6.jar))
+ - hiddentest (jar(mods/hiddentest-26.2-1.0.0.jar))
+ - minecraft (composite(filtered(jar(../WondrousWilds_26.2/neoforge/build/moddev/artifacts/minecraft-patched-26.2.0.93.jar)), filtered(jar(../WondrousWilds_26.2/neoforge/build/moddev/artifacts/minecraft-patched-26.2.0.93.jar))))
+ - mixinextras.neoforge (jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.2.0.93/6c86cacae3e5cd52f4f2307d980f468ad8869126/neoforge-26.2.0.93-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - wondrouswilds (composite(folder(../WondrousWilds_26.2/neoforge/build/classes/java/main), folder(../WondrousWilds_26.2/neoforge/build/resources/main)))
+[10:03:20] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 46ms
+[10:03:22] [Datafixer Bootstrap #0/INFO] [mojang/DataFixerBuilder]: 298 Datafixer optimizations took 566 milliseconds
+[10:03:22] [main/WARN] [os.dr.wi.pe.PerfmonDisabled/]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
+[10:03:23] [main/WARN] [os.ut.pl.wi.PerfDataUtil/]: Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB8
+[10:03:23] [main/WARN] [os.ut.pl.wi.PerfCounterQueryHandler/]: Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
+[10:03:23] [main/INFO] [os.ut.pl.wi.PerfCounterQuery/]: Disabling further attempts to query Paging File.
+[10:03:25] [main/WARN] [os.ut.pl.wi.WmiQueryHandler/]: COM exception: Invalid Query: SELECT PERCENTUSAGE FROM Win32_PerfRawData_PerfOS_PagingFile
+[10:03:25] [main/ERROR] [os.dr.wi.re.HkeyPerformanceDataUtil/]: Unable to locate English counter names in registry Perflib 009. Counters may need to be rebuilt: 
+com.sun.jna.platform.win32.Win32Exception: The parameter is incorrect.
+	at com.sun.jna.platform.win32.Advapi32Util.registryGetStringArray(Advapi32Util.java:921) ~[jna-platform-5.17.0.jar:5.17.0 (b0)] {}
+	at com.sun.jna.platform.win32.Advapi32Util.registryGetStringArray(Advapi32Util.java:898) ~[jna-platform-5.17.0.jar:5.17.0 (b0)] {}
+	at oshi.driver.windows.registry.HkeyPerformanceDataUtil.mapCounterIndicesFromRegistry(HkeyPerformanceDataUtil.java:274) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.driver.windows.registry.HkeyPerformanceDataUtil.<clinit>(HkeyPerformanceDataUtil.java:51) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.driver.windows.registry.ProcessPerformanceData.buildProcessMapFromRegistry(ProcessPerformanceData.java:45) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.queryProcessMapFromRegistry(WindowsOperatingSystem.java:328) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.util.Memoizer$1.get(Memoizer.java:65) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.processMapToList(WindowsOperatingSystem.java:298) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.windows.WindowsOperatingSystem.getProcess(WindowsOperatingSystem.java:292) [oshi-core-6.9.0.jar:6.9.0] {}
+	at oshi.software.os.OperatingSystem.getCurrentProcess(OperatingSystem.java:246) [oshi-core-6.9.0.jar:6.9.0] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[10:03:25] [main/WARN] [os.ut.pl.wi.PerfCounterQuery/]: Unable to locate English counter names in registry Perflib 009. Assuming English counters. Error 0x80070057. See https://support.microsoft.com/en-us/help/300956/how-to-manually-rebuild-performance-counter-library-values
+[10:03:25] [main/WARN] [os.ut.pl.wi.PerfCounterWildcardQuery/]: Failed to locate performance object for Process in the registry. Performance counters may be corrupt. Pdh call failed with error code 0xC0000BB8
+[10:03:25] [main/INFO] [os.ut.pl.wi.PerfCounterWildcardQuery/]: Disabling further attempts to query Process.
+[10:03:29] [main/WARN] [os.ut.pl.wi.WmiQueryHandler/]: COM exception: Invalid Query: SELECT NAME,PRIORITYBASE,ELAPSEDTIME,IDPROCESS,CREATINGPROCESSID,IOREADBYTESPERSEC,IOWRITEBYTESPERSEC,PRIVATEBYTES,PAGEFAULTSPERSEC FROM Win32_PerfRawData_PerfProc_Process WHERE NOT Name LIKE "%_Total"
+[10:03:29] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Loads
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getUserTime()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$0(SystemReport.java:191) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:188) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[10:03:29] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Virtual Size (MiB)
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getVirtualSize()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$1(SystemReport.java:208) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:208) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[10:03:29] [main/WARN] [minecraft/SystemReport]: Failed to get system info for Process Resident Size (MiB)
+java.lang.NullPointerException: Cannot invoke "oshi.software.os.OSProcess.getResidentSetSize()" because "process" is null
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putProcessDetails$2(SystemReport.java:209) ~[minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.setDetail(SystemReport.java:96) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putProcessDetails(SystemReport.java:209) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$putSoftware$0(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.putSoftware(SystemReport.java:115) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.lambda$new$7(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.ignoreErrors(SystemReport.java:120) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.SystemReport.<init>(SystemReport.java:68) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.<init>(CrashReport.java:32) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.CrashReport.preload(CrashReport.java:226) [minecraft-patched-26.2.0.93.jar:?] {}
+	at TRANSFORMER/minecraft@26.2/net.minecraft.client.main.Main.main(Main.java:160) [minecraft-patched-26.2.0.93.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-11.0.16.jar:11.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+[10:03:29] [pool-11-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, time] and [time, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, set, timemarker] and [time, set, time] with inputs: [012]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, time] and [time, of, clock, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[10:03:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [time, of, clock, set, timemarker] and [time, of, clock, set, time] with inputs: [012]
+[10:03:37] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.2.0.93, for MC 26.2
+[10:03:37] [modloading-worker-0/INFO] [hi.PlayerScript/]: HIDDENTEST script ..\WondrousWilds_26.2\build\playtest\playtest_26.2.txt with 1011 steps
+[10:03:37] [modloading-worker-0/INFO] [hi.HiddenTest/]: HIDDENTEST armed for wondrouswilds
+[10:03:37] [modloading-sync-worker/INFO] [wondrouswilds/]: Wondrous Wilds initializing!
+[10:03:37] [modloading-sync-worker/INFO] [wondrouswilds/]: Wondrous Wilds initialized and ready!
+[10:03:38] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[10:03:38] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[10:03:38] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.4.1+2
+[10:03:38] [Render thread/INFO] [minecraft/Minecraft]: Using graphics backend OpenGL, using drivers: 3.3.0 Core Profile Context 26.11.2.261112
+[10:03:38] [Render thread/INFO] [minecraft/Minecraft]: Using graphics device: AMD Radeon RX 6700 XT (ATI Technologies Inc.)
+[10:03:38] [Render thread/INFO] [minecraft/Minecraft]: Using graphics device extensions: GL_ARB_multi_draw_indirect, GL_ARB_buffer_storage, GL_ARB_shader_draw_parameters, GL_ARB_base_instance, GL_KHR_debug, GL_ARB_draw_indirect, GL_ARB_clip_control, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+[10:03:40] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/wondrouswilds, mod/hiddentest, mod/cloth_config, mod/geckolib, mod/neoforge
+[10:03:41] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_pua-17.0.01.hex, loading
+[10:03:41] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-17.0.01.hex, loading
+[10:03:41] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-17.0.01.hex, loading
+[10:03:42] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_translucent_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[10:03:42] [Render thread/WARN] [mojang/GlProgram]: neoforge:pipeline/item_cutout_unlit shader program does not use sampler Sampler2 defined in the pipeline. This might be a bug.
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[10:03:42] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[10:03:43] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[10:03:43] [Render thread/INFO] [GeckoLib/]: Loaded 2 models and 2 animations from resources
+[10:03:43] [Render thread/WARN] [minecraft/DeprecatedTranslationsInfo]: Missing translation key for rename: debug.profiling.start.rebindable
+[10:03:43] [Render thread/WARN] [minecraft/DeprecatedTranslationsInfo]: Missing translation key for rename: gamerule.lavaSourceConversion
+[10:03:44] [Render thread/WARN] [ne.ne.ne.cl.lo.ClientModLoader/LOADING]: Mods loaded with 2 warning(s)
+[10:03:44] [Render thread/WARN] [ne.ne.ne.cl.lo.ClientModLoader/LOADING]: Mod wondrouswilds uses the deprecated `logoFile` property; change to `bannerFile` and/or (for square icons) `iconFile`
+[10:03:44] [Render thread/WARN] [ne.ne.ne.cl.lo.ClientModLoader/LOADING]: Mod cloth_config uses the deprecated `logoFile` property; change to `bannerFile` and/or (for square icons) `iconFile`
+[10:03:55] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST dismissing net.neoforged.neoforge.client.gui.LoadingErrorScreen
+[10:03:55] [Render thread/INFO] [minecraft/LevelStorageSource]: Deleting level hiddentest
+[10:03:55] [Render thread/INFO] [minecraft/LevelStorageSource]: Attempt 1...
+[10:03:55] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST creating superflat world hiddentest
+[10:03:56] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1649 recipes
+[10:03:56] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1757 advancements
+[10:03:56] [Render thread/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[10:03:56] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 26.2
+[10:03:56] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[10:03:56] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Selecting global world spawn...
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 0 persistent chunks...
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:overworld
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_end
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_nether
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[10:03:57] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:03:57] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 48 chunks for player spawn...
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 58%
+[10:03:57] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 1069 ms
+[10:03:58] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:5123b0d6] logged in with entity id 1 at (4.5, -60.0, 4.5)
+[10:03:58] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[10:03:58] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 4, from 10
+[10:03:58] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from Dev due to missing Services public key
+[10:03:58] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
+[10:03:58] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
+[10:03:58] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS joined superflat world
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 8.
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[10:03:58] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[10:03:59] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[10:04:00] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST registries wondrouswilds: items=66 blocks=66 blockEntities=2 entities=2 fluids=0 menus=1
+[10:04:00] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS registries read (items=66 blocks=66 blockEntities=2 entities=2)
+[10:04:00] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST recipes wondrouswilds: 64 loaded in RecipeManager, 64 recipe files, 0 skipped by false conditions
+[10:04:00] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS recipes 64 loaded, 64 files, 0 skipped by false conditions
+[10:04:01] [Render thread/WARN] [minecraft/ModelManager]: Missing item model for location hiddentest:missing_probe
+[10:04:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST models wondrouswilds: 66 items, 384 block states checked
+[10:04:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS models (66 items, 384 block states)
+[10:04:01] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS textures
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /time set noon
+[10:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: Set minecraft:overworld to time marker minecraft:noon
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /weather clear
+[10:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: Set the weather to clear
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /gamerule advance_time false
+[10:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule advance_time is now set to: false
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST /gamerule spawn_mobs false
+[10:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule spawn_mobs is now set to: false
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST placed 66 of 66 blocks
+[10:04:02] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS placed all 66 blocks
+[10:04:02] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to 7.500000, -57.000000, 0.500000
+[10:04:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set minecraft:overworld to time marker minecraft:noon]
+[10:04:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the weather to clear]
+[10:04:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Gamerule advance_time is now set to: false]
+[10:04:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Gamerule spawn_mobs is now set to: false]
+[10:04:02] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to 7.500000, -57.000000, 0.500000]
+[10:04:08] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST after 120 ticks 66 of 66 placed blocks still stand
+[10:04:08] [Server thread/INFO] [hi.HiddenTest/]: HIDDENTEST PASS world ticked and rendered 120 ticks with mod blocks (66/66 still standing)
+[10:04:11] [IO-Worker-1/INFO] [hi.HiddenTest/]: HIDDENTEST screenshot Saved screenshot as hiddentest_wondrouswilds.png
+[10:04:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule advance_time false -> 0 Gamerule advance_time is now set to: false
+[10:04:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule spawn_mobs false -> 0 Gamerule spawn_mobs is now set to: false
+[10:04:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule advance_weather false -> 0 Gamerule advance_weather is now set to: false
+[10:04:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set day -> 25000 Set minecraft:overworld to time marker minecraft:day
+[10:04:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /weather clear -> -1 Set the weather to clear
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -40 40 -52 -37 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -40 40 -61 -37 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -36 40 -52 -33 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -36 40 -61 -33 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -32 40 -52 -29 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -32 40 -61 -29 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -28 40 -52 -25 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -28 40 -61 -25 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -24 40 -52 -21 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -24 40 -61 -21 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -20 40 -52 -17 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -20 40 -61 -17 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -16 40 -52 -13 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -16 40 -61 -13 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -12 40 -52 -9 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -12 40 -61 -9 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -8 40 -52 -5 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -8 40 -61 -5 minecraft:grass_block -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 -4 40 -52 -1 minecraft:air -> 0 No blocks were filled
+[10:04:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 -4 40 -61 -1 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 0 40 -52 3 minecraft:air -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 0 40 -61 3 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 4 40 -52 7 minecraft:air -> 16 Successfully filled 16 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 4 40 -61 7 minecraft:grass_block -> 2 Successfully filled 2 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 8 40 -52 11 minecraft:air -> 16 Successfully filled 16 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 8 40 -61 11 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 12 40 -52 15 minecraft:air -> 15 Successfully filled 15 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 12 40 -61 15 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 16 40 -52 19 minecraft:air -> 16 Successfully filled 16 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 16 40 -61 19 minecraft:grass_block -> 2 Successfully filled 2 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 20 40 -52 23 minecraft:air -> 2 Successfully filled 2 block(s)
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 20 40 -61 23 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 24 40 -52 27 minecraft:air -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 24 40 -61 27 minecraft:grass_block -> 0 No blocks were filled
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 0 -60 0 minecraft:crafting_table -> 1 Changed the block at 0, -60, 0
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamemode survival @a -> 1 Set Dev's game mode to Survival Mode
+[10:04:13] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Your game mode has been updated to Survival Mode
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /effect give @a minecraft:saturation infinite 10 true -> 1 Applied effect Saturation to Dev
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /effect give @a minecraft:resistance infinite 10 true -> 1 Applied effect Resistance to Dev
+[10:04:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /difficulty peaceful -> 0 The difficulty has been set to Peaceful
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /difficulty normal -> 0 The difficulty has been set to Normal
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- setup
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if entity @e[type=!minecraft:player,type=!minecraft:item] -> 2 Test passed. Count: 2
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!minecraft:player] -> 2 Killed 2 entities
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -12 -60 -12 92 -56 -12 minecraft:barrier -> 525 Successfully filled 525 block(s)
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -12 -60 92 92 -56 92 minecraft:barrier -> 525 Successfully filled 525 block(s)
+[10:04:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -12 -60 -11 -12 -56 91 minecraft:barrier -> 515 Successfully filled 515 block(s)
+[10:04:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill 92 -60 -11 92 -56 91 minecraft:barrier -> 515 Successfully filled 515 block(s)
+[10:04:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- sample of 2 of 64 crafting recipes through a crafting table (all are checked headless)
+[10:04:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /recipe give @a * -> 1631 Unlocked 1649 recipe(s) for Dev
+[10:04:16] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1626 advancements
+[10:04:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[10:04:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -60, 0 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:19] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Bad Hair Day]
+[10:04:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Bad Hair Day]
+[10:04:19] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1630 advancements
+[10:04:19] [Server thread/INFO] [minecraft/MinecraftServer]: Dev has made the advancement [Home Sweet Home]
+[10:04:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Dev has made the advancement [Home Sweet Home]
+[10:04:19] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1630 advancements
+[10:04:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft wondrouswilds:birch_nest_box (wondrouswilds:birch_nest_box made 1xwondrouswilds:birch_nest_box)
+[10:04:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[10:04:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -60, 0 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS craft wondrouswilds:hollow_warped_stem (wondrouswilds:hollow_warped_stem made 4xwondrouswilds:hollow_warped_stem)
+[10:04:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 4 Removed 4 item(s) from player Dev
+[10:04:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every block placed by the player and kept (60)
+[10:04:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule random_tick_speed 0 -> 0 Gamerule random_tick_speed is now set to: 0
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 8.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 8.500000
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 6 40 -52 9 minecraft:air -> 0 No blocks were filled
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 6 40 -61 9 minecraft:grass_block -> 0 No blocks were filled
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 8.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 8.500000
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=0.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 1 Killed Slimeball
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:acacia_tree_hollow
+[10:04:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 6 up: server placed wondrouswilds:acacia_tree_hollow (held 1 -> 0)
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 8.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 8.500000
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=2.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:birch_nest_box
+[10:04:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 6 up: server placed wondrouswilds:birch_nest_box (held 1 -> 0)
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 8.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 8.500000
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=4.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:birch_tree_hollow
+[10:04:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 6 up: server placed wondrouswilds:birch_tree_hollow (held 1 -> 0)
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 8.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 8.500000
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=6.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dark_oak_tree_hollow
+[10:04:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 6 up: server placed wondrouswilds:dark_oak_tree_hollow (held 1 -> 0)
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 8.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 8.500000
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=8.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_acacia_log
+[10:04:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 6 up: server placed wondrouswilds:dead_acacia_log (held 1 -> 0)
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 8.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 8.500000
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=10.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_acacia_wood
+[10:04:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 6 up: server placed wondrouswilds:dead_acacia_wood (held 1 -> 0)
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 8.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 8.500000
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=12.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_birch_log
+[10:04:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 6 up: server placed wondrouswilds:dead_birch_log (held 1 -> 0)
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 8.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 8.500000
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=14.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_birch_wood
+[10:04:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 6 up: server placed wondrouswilds:dead_birch_wood (held 1 -> 0)
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 8.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 8.500000
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=16.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_crimson_hyphae
+[10:04:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 6 up: server placed wondrouswilds:dead_crimson_hyphae (held 1 -> 0)
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 8.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 8.500000
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=18.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_crimson_stem
+[10:04:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 6 up: server placed wondrouswilds:dead_crimson_stem (held 1 -> 0)
+[10:04:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 8.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 8.500000
+[10:04:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=20.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_dark_oak_log
+[10:04:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 6 up: server placed wondrouswilds:dead_dark_oak_log (held 1 -> 0)
+[10:04:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 8.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 8.500000
+[10:04:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=22.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_dark_oak_wood
+[10:04:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 6 up: server placed wondrouswilds:dead_dark_oak_wood (held 1 -> 0)
+[10:04:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 8.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 8.500000
+[10:04:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=24.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_jungle_log
+[10:04:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 6 up: server placed wondrouswilds:dead_jungle_log (held 1 -> 0)
+[10:04:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 8.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 8.500000
+[10:04:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=26.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_jungle_wood
+[10:04:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 6 up: server placed wondrouswilds:dead_jungle_wood (held 1 -> 0)
+[10:04:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 8.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 8.500000
+[10:04:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=28.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_mangrove_log
+[10:04:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 6 up: server placed wondrouswilds:dead_mangrove_log (held 1 -> 0)
+[10:04:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 8.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 8.500000
+[10:04:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=30.5,y=-60,z=6.5,distance=..4] -> 0 No entity was found
+[10:04:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_mangrove_wood
+[10:04:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 6 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 6 up: server placed wondrouswilds:dead_mangrove_wood (held 1 -> 0)
+[10:04:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 6 up holding minecraft:air -> Pass[]
+[10:04:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 12.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 12.500000
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 10 40 -52 13 minecraft:air -> 0 No blocks were filled
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 10 40 -61 13 minecraft:grass_block -> 0 No blocks were filled
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 12.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 12.500000
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=0.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_oak_log
+[10:04:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 10 up: server placed wondrouswilds:dead_oak_log (held 1 -> 0)
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 10 up holding minecraft:air -> Pass[]
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 12.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 12.500000
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=2.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_oak_wood
+[10:04:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 10 up: server placed wondrouswilds:dead_oak_wood (held 1 -> 0)
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 10 up holding minecraft:air -> Pass[]
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 12.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 12.500000
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=4.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:04:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_spruce_log
+[10:04:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:04:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 10 up: server placed wondrouswilds:dead_spruce_log (held 1 -> 0)
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 12.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 12.500000
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=6.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_spruce_wood
+[10:05:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 10 up: server placed wondrouswilds:dead_spruce_wood (held 1 -> 0)
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 12.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 12.500000
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=8.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_warped_hyphae
+[10:05:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 10 up: server placed wondrouswilds:dead_warped_hyphae (held 1 -> 0)
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 12.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 12.500000
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=10.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:dead_warped_stem
+[10:05:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 10 up: server placed wondrouswilds:dead_warped_stem (held 1 -> 0)
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 12.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 12.500000
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=12.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_acacia_log
+[10:05:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 10 up: server placed wondrouswilds:hollow_acacia_log (held 1 -> 0)
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 12.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 12.500000
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=14.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_birch_log
+[10:05:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 10 up: server placed wondrouswilds:hollow_birch_log (held 1 -> 0)
+[10:05:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 12.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 12.500000
+[10:05:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=16.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_crimson_stem
+[10:05:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 10 up: server placed wondrouswilds:hollow_crimson_stem (held 1 -> 0)
+[10:05:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 12.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 12.500000
+[10:05:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=18.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dark_oak_log
+[10:05:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 10 up: server placed wondrouswilds:hollow_dark_oak_log (held 1 -> 0)
+[10:05:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 12.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 12.500000
+[10:05:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=20.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_acacia_log
+[10:05:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 10 up: server placed wondrouswilds:hollow_dead_acacia_log (held 1 -> 0)
+[10:05:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 12.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 12.500000
+[10:05:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=22.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_birch_log
+[10:05:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 10 up: server placed wondrouswilds:hollow_dead_birch_log (held 1 -> 0)
+[10:05:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 12.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 12.500000
+[10:05:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=24.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_crimson_stem
+[10:05:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 10 up: server placed wondrouswilds:hollow_dead_crimson_stem (held 1 -> 0)
+[10:05:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 12.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 12.500000
+[10:05:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=26.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_dark_oak_log
+[10:05:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 10 up: server placed wondrouswilds:hollow_dead_dark_oak_log (held 1 -> 0)
+[10:05:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 12.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 12.500000
+[10:05:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=28.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:22] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_jungle_log
+[10:05:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 10 up: server placed wondrouswilds:hollow_dead_jungle_log (held 1 -> 0)
+[10:05:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 12.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 12.500000
+[10:05:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=30.5,y=-60,z=10.5,distance=..4] -> 0 No entity was found
+[10:05:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_mangrove_log
+[10:05:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 10 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 10 up: server placed wondrouswilds:hollow_dead_mangrove_log (held 1 -> 0)
+[10:05:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 10 up holding minecraft:air -> Pass[]
+[10:05:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 16.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 16.500000
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 14 40 -52 17 minecraft:air -> 0 No blocks were filled
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 14 40 -61 17 minecraft:grass_block -> 0 No blocks were filled
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 16.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 16.500000
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=0.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_oak_log
+[10:05:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 14 up: server placed wondrouswilds:hollow_dead_oak_log (held 1 -> 0)
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 16.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 16.500000
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=2.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_spruce_log
+[10:05:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 14 up: server placed wondrouswilds:hollow_dead_spruce_log (held 1 -> 0)
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 16.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 16.500000
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=4.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_dead_warped_stem
+[10:05:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:31] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 14 up: server placed wondrouswilds:hollow_dead_warped_stem (held 1 -> 0)
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 16.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 16.500000
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=6.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:32] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_jungle_log
+[10:05:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 14 up: server placed wondrouswilds:hollow_jungle_log (held 1 -> 0)
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 16.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 16.500000
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=8.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_mangrove_log
+[10:05:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 14 up: server placed wondrouswilds:hollow_mangrove_log (held 1 -> 0)
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 16.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 16.500000
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=10.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_oak_log
+[10:05:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 14 up: server placed wondrouswilds:hollow_oak_log (held 1 -> 0)
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 16.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 16.500000
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=12.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_spruce_log
+[10:05:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 14 up: server placed wondrouswilds:hollow_spruce_log (held 1 -> 0)
+[10:05:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 16.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 16.500000
+[10:05:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=14.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_acacia_log
+[10:05:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 14 up: server placed wondrouswilds:hollow_stripped_acacia_log (held 1 -> 0)
+[10:05:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 16.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 16.500000
+[10:05:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=16.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_birch_log
+[10:05:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 14 up: server placed wondrouswilds:hollow_stripped_birch_log (held 1 -> 0)
+[10:05:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 16.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 16.500000
+[10:05:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=18.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_crimson_stem
+[10:05:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 14 up: server placed wondrouswilds:hollow_stripped_crimson_stem (held 1 -> 0)
+[10:05:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 16.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 16.500000
+[10:05:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=20.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_dark_oak_log
+[10:05:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 14 up: server placed wondrouswilds:hollow_stripped_dark_oak_log (held 1 -> 0)
+[10:05:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 16.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 16.500000
+[10:05:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=22.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_jungle_log
+[10:05:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 14 up: server placed wondrouswilds:hollow_stripped_jungle_log (held 1 -> 0)
+[10:05:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 24.5 -60 16.5 180 60 -> 1 Teleported Dev to 24.500000, -60.000000, 16.500000
+[10:05:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=24.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_mangrove_log
+[10:05:50] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 14 up: server placed wondrouswilds:hollow_stripped_mangrove_log (held 1 -> 0)
+[10:05:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 24, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 26.5 -60 16.5 180 60 -> 1 Teleported Dev to 26.500000, -60.000000, 16.500000
+[10:05:51] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=26.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_oak_log
+[10:05:52] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 14 up: server placed wondrouswilds:hollow_stripped_oak_log (held 1 -> 0)
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 26, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 28.5 -60 16.5 180 60 -> 1 Teleported Dev to 28.500000, -60.000000, 16.500000
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=28.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:53] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_spruce_log
+[10:05:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 14 up: server placed wondrouswilds:hollow_stripped_spruce_log (held 1 -> 0)
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 28, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 30.5 -60 16.5 180 60 -> 1 Teleported Dev to 30.500000, -60.000000, 16.500000
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=30.5,y=-60,z=14.5,distance=..4] -> 0 No entity was found
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:55] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_stripped_warped_stem
+[10:05:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 14 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 14 up: server placed wondrouswilds:hollow_stripped_warped_stem (held 1 -> 0)
+[10:05:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 30, -61, 14 up holding minecraft:air -> Pass[]
+[10:05:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 20.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 20.500000
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -60 18 40 -52 21 minecraft:air -> 0 No blocks were filled
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -8 -61 18 40 -61 21 minecraft:grass_block -> 0 No blocks were filled
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 20.5 180 60 -> 1 Teleported Dev to 0.500000, -60.000000, 20.500000
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=0.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:05:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:hollow_warped_stem
+[10:05:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:05:59] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 18 up: server placed wondrouswilds:hollow_warped_stem (held 1 -> 0)
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 2.5 -60 20.5 180 60 -> 1 Teleported Dev to 2.500000, -60.000000, 20.500000
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=2.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:jungle_tree_hollow
+[10:06:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 18 up: server placed wondrouswilds:jungle_tree_hollow (held 1 -> 0)
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 2, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 4.5 -60 20.5 180 60 -> 1 Teleported Dev to 4.500000, -60.000000, 20.500000
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=4.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:02] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:mangrove_tree_hollow
+[10:06:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:03] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 18 up: server placed wondrouswilds:mangrove_tree_hollow (held 1 -> 0)
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 4, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 20.5 180 60 -> 1 Teleported Dev to 6.500000, -60.000000, 20.500000
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=6.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:oak_tree_hollow
+[10:06:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 18 up: server placed wondrouswilds:oak_tree_hollow (held 1 -> 0)
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 8.5 -60 20.5 180 60 -> 1 Teleported Dev to 8.500000, -60.000000, 20.500000
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=8.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:orange_birch_leaves
+[10:06:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 18 up: server placed wondrouswilds:orange_birch_leaves (held 1 -> 0)
+[10:06:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 8, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 10.5 -60 20.5 180 60 -> 1 Teleported Dev to 10.500000, -60.000000, 20.500000
+[10:06:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=10.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:pink_violet
+[10:06:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 18 up: server placed wondrouswilds:pink_violet (held 1 -> 0)
+[10:06:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 10, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 12.5 -60 20.5 180 60 -> 1 Teleported Dev to 12.500000, -60.000000, 20.500000
+[10:06:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=12.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:purple_violet
+[10:06:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 18 up: server placed wondrouswilds:purple_violet (held 1 -> 0)
+[10:06:11] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 12, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 14.5 -60 20.5 180 60 -> 1 Teleported Dev to 14.500000, -60.000000, 20.500000
+[10:06:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=14.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:12] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:red_birch_leaves
+[10:06:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 18 up: server placed wondrouswilds:red_birch_leaves (held 1 -> 0)
+[10:06:13] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 14, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 20.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 20.500000
+[10:06:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=16.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:14] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:red_violet
+[10:06:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 18 up: server placed wondrouswilds:red_violet (held 1 -> 0)
+[10:06:15] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 16, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 18.5 -60 20.5 180 60 -> 1 Teleported Dev to 18.500000, -60.000000, 20.500000
+[10:06:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=18.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:16] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:spruce_tree_hollow
+[10:06:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 18 up: server placed wondrouswilds:spruce_tree_hollow (held 1 -> 0)
+[10:06:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 18, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:17] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 20.5 -60 20.5 180 60 -> 1 Teleported Dev to 20.500000, -60.000000, 20.500000
+[10:06:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=20.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:18] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:white_violet
+[10:06:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 18 up: server placed wondrouswilds:white_violet (held 1 -> 0)
+[10:06:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 20, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 22.5 -60 20.5 180 60 -> 1 Teleported Dev to 22.500000, -60.000000, 20.500000
+[10:06:19] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=!player,type=!item,x=22.5,y=-60,z=18.5,distance=..4] -> 0 No entity was found
+[10:06:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=item] -> 0 No entity was found
+[10:06:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:yellow_birch_leaves
+[10:06:20] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 18 up holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 18 up: server placed wondrouswilds:yellow_birch_leaves (held 1 -> 0)
+[10:06:21] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 22, -61, 18 up holding minecraft:air -> Pass[]
+[10:06:23] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 8.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 8.500000
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 6 wondrouswilds:acacia_tree_hollow -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept acacia_tree_hollow (execute if block 0 -60 6 wondrouswilds:acacia_tree_hollow -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 6 wondrouswilds:birch_nest_box -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept birch_nest_box (execute if block 2 -60 6 wondrouswilds:birch_nest_box -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 6 wondrouswilds:birch_tree_hollow -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept birch_tree_hollow (execute if block 4 -60 6 wondrouswilds:birch_tree_hollow -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 6 wondrouswilds:dark_oak_tree_hollow -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dark_oak_tree_hollow (execute if block 6 -60 6 wondrouswilds:dark_oak_tree_hollow -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 6 wondrouswilds:dead_acacia_log -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_acacia_log (execute if block 8 -60 6 wondrouswilds:dead_acacia_log -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 6 wondrouswilds:dead_acacia_wood -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_acacia_wood (execute if block 10 -60 6 wondrouswilds:dead_acacia_wood -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 6 wondrouswilds:dead_birch_log -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_birch_log (execute if block 12 -60 6 wondrouswilds:dead_birch_log -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 6 wondrouswilds:dead_birch_wood -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_birch_wood (execute if block 14 -60 6 wondrouswilds:dead_birch_wood -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 6 wondrouswilds:dead_crimson_hyphae -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_crimson_hyphae (execute if block 16 -60 6 wondrouswilds:dead_crimson_hyphae -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 6 wondrouswilds:dead_crimson_stem -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_crimson_stem (execute if block 18 -60 6 wondrouswilds:dead_crimson_stem -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 6 wondrouswilds:dead_dark_oak_log -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_dark_oak_log (execute if block 20 -60 6 wondrouswilds:dead_dark_oak_log -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 6 wondrouswilds:dead_dark_oak_wood -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_dark_oak_wood (execute if block 22 -60 6 wondrouswilds:dead_dark_oak_wood -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 6 wondrouswilds:dead_jungle_log -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_jungle_log (execute if block 24 -60 6 wondrouswilds:dead_jungle_log -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 6 wondrouswilds:dead_jungle_wood -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_jungle_wood (execute if block 26 -60 6 wondrouswilds:dead_jungle_wood -> 1 Test passed)
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 6 wondrouswilds:dead_mangrove_log -> 1 Test passed
+[10:06:24] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_mangrove_log (execute if block 28 -60 6 wondrouswilds:dead_mangrove_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 6 wondrouswilds:dead_mangrove_wood -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_mangrove_wood (execute if block 30 -60 6 wondrouswilds:dead_mangrove_wood -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 12.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 12.500000
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 10 wondrouswilds:dead_oak_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_oak_log (execute if block 0 -60 10 wondrouswilds:dead_oak_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 10 wondrouswilds:dead_oak_wood -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_oak_wood (execute if block 2 -60 10 wondrouswilds:dead_oak_wood -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 10 wondrouswilds:dead_spruce_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_spruce_log (execute if block 4 -60 10 wondrouswilds:dead_spruce_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 10 wondrouswilds:dead_spruce_wood -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_spruce_wood (execute if block 6 -60 10 wondrouswilds:dead_spruce_wood -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 10 wondrouswilds:dead_warped_hyphae -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_warped_hyphae (execute if block 8 -60 10 wondrouswilds:dead_warped_hyphae -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 10 wondrouswilds:dead_warped_stem -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept dead_warped_stem (execute if block 10 -60 10 wondrouswilds:dead_warped_stem -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 10 wondrouswilds:hollow_acacia_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_acacia_log (execute if block 12 -60 10 wondrouswilds:hollow_acacia_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 10 wondrouswilds:hollow_birch_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_birch_log (execute if block 14 -60 10 wondrouswilds:hollow_birch_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 10 wondrouswilds:hollow_crimson_stem -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_crimson_stem (execute if block 16 -60 10 wondrouswilds:hollow_crimson_stem -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 10 wondrouswilds:hollow_dark_oak_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dark_oak_log (execute if block 18 -60 10 wondrouswilds:hollow_dark_oak_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 10 wondrouswilds:hollow_dead_acacia_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_acacia_log (execute if block 20 -60 10 wondrouswilds:hollow_dead_acacia_log -> 1 Test passed)
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 10 wondrouswilds:hollow_dead_birch_log -> 1 Test passed
+[10:06:25] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_birch_log (execute if block 22 -60 10 wondrouswilds:hollow_dead_birch_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 10 wondrouswilds:hollow_dead_crimson_stem -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_crimson_stem (execute if block 24 -60 10 wondrouswilds:hollow_dead_crimson_stem -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 10 wondrouswilds:hollow_dead_dark_oak_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_dark_oak_log (execute if block 26 -60 10 wondrouswilds:hollow_dead_dark_oak_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 10 wondrouswilds:hollow_dead_jungle_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_jungle_log (execute if block 28 -60 10 wondrouswilds:hollow_dead_jungle_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 10 wondrouswilds:hollow_dead_mangrove_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_mangrove_log (execute if block 30 -60 10 wondrouswilds:hollow_dead_mangrove_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 16.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 16.500000
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 14 wondrouswilds:hollow_dead_oak_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_oak_log (execute if block 0 -60 14 wondrouswilds:hollow_dead_oak_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 14 wondrouswilds:hollow_dead_spruce_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_spruce_log (execute if block 2 -60 14 wondrouswilds:hollow_dead_spruce_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 14 wondrouswilds:hollow_dead_warped_stem -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_dead_warped_stem (execute if block 4 -60 14 wondrouswilds:hollow_dead_warped_stem -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 14 wondrouswilds:hollow_jungle_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_jungle_log (execute if block 6 -60 14 wondrouswilds:hollow_jungle_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 14 wondrouswilds:hollow_mangrove_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_mangrove_log (execute if block 8 -60 14 wondrouswilds:hollow_mangrove_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 14 wondrouswilds:hollow_oak_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_oak_log (execute if block 10 -60 14 wondrouswilds:hollow_oak_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 14 wondrouswilds:hollow_spruce_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_spruce_log (execute if block 12 -60 14 wondrouswilds:hollow_spruce_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 14 wondrouswilds:hollow_stripped_acacia_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_acacia_log (execute if block 14 -60 14 wondrouswilds:hollow_stripped_acacia_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 14 wondrouswilds:hollow_stripped_birch_log -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_birch_log (execute if block 16 -60 14 wondrouswilds:hollow_stripped_birch_log -> 1 Test passed)
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 14 wondrouswilds:hollow_stripped_crimson_stem -> 1 Test passed
+[10:06:26] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_crimson_stem (execute if block 18 -60 14 wondrouswilds:hollow_stripped_crimson_stem -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 14 wondrouswilds:hollow_stripped_dark_oak_log -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_dark_oak_log (execute if block 20 -60 14 wondrouswilds:hollow_stripped_dark_oak_log -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 14 wondrouswilds:hollow_stripped_jungle_log -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_jungle_log (execute if block 22 -60 14 wondrouswilds:hollow_stripped_jungle_log -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 24 -60 14 wondrouswilds:hollow_stripped_mangrove_log -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_mangrove_log (execute if block 24 -60 14 wondrouswilds:hollow_stripped_mangrove_log -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 26 -60 14 wondrouswilds:hollow_stripped_oak_log -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_oak_log (execute if block 26 -60 14 wondrouswilds:hollow_stripped_oak_log -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 28 -60 14 wondrouswilds:hollow_stripped_spruce_log -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_spruce_log (execute if block 28 -60 14 wondrouswilds:hollow_stripped_spruce_log -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 30 -60 14 wondrouswilds:hollow_stripped_warped_stem -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_stripped_warped_stem (execute if block 30 -60 14 wondrouswilds:hollow_stripped_warped_stem -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 16.5 -60 20.5 180 60 -> 1 Teleported Dev to 16.500000, -60.000000, 20.500000
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 0 -60 18 wondrouswilds:hollow_warped_stem -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept hollow_warped_stem (execute if block 0 -60 18 wondrouswilds:hollow_warped_stem -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 2 -60 18 wondrouswilds:jungle_tree_hollow -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept jungle_tree_hollow (execute if block 2 -60 18 wondrouswilds:jungle_tree_hollow -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 4 -60 18 wondrouswilds:mangrove_tree_hollow -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept mangrove_tree_hollow (execute if block 4 -60 18 wondrouswilds:mangrove_tree_hollow -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 6 -60 18 wondrouswilds:oak_tree_hollow -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept oak_tree_hollow (execute if block 6 -60 18 wondrouswilds:oak_tree_hollow -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 8 -60 18 wondrouswilds:orange_birch_leaves -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept orange_birch_leaves (execute if block 8 -60 18 wondrouswilds:orange_birch_leaves -> 1 Test passed)
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 10 -60 18 wondrouswilds:pink_violet -> 1 Test passed
+[10:06:27] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept pink_violet (execute if block 10 -60 18 wondrouswilds:pink_violet -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 12 -60 18 wondrouswilds:purple_violet -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept purple_violet (execute if block 12 -60 18 wondrouswilds:purple_violet -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 14 -60 18 wondrouswilds:red_birch_leaves -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept red_birch_leaves (execute if block 14 -60 18 wondrouswilds:red_birch_leaves -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 16 -60 18 wondrouswilds:red_violet -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept red_violet (execute if block 16 -60 18 wondrouswilds:red_violet -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 18 -60 18 wondrouswilds:spruce_tree_hollow -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept spruce_tree_hollow (execute if block 18 -60 18 wondrouswilds:spruce_tree_hollow -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 20 -60 18 wondrouswilds:white_violet -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept white_violet (execute if block 20 -60 18 wondrouswilds:white_violet -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 22 -60 18 wondrouswilds:yellow_birch_leaves -> 1 Test passed
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS placed and kept yellow_birch_leaves (execute if block 22 -60 18 wondrouswilds:yellow_birch_leaves -> 1 Test passed)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /gamerule random_tick_speed 3 -> 3 Gamerule random_tick_speed is now set to: 3
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every menu (1)
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 0 -60 -8 wondrouswilds:birch_nest_box -> 1 Changed the block at 0, -60, -8
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 -6.5 180 40 -> 1 Teleported Dev to 0.500000, -60.000000, -6.500000
+[10:06:28] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -60, -8 south holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:29] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS menu opens birch_nest_box (open menu wondrouswilds:nest_box)
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST menu wondrouswilds:nest_box id 3: 0(c0)=0xminecraft:air
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- survival loop
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /difficulty normal -> 0 The difficulty did not change; it is already set to Normal
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /weather clear -> -1 Set the weather to clear
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set noon -> 30000 Set minecraft:overworld to time marker minecraft:noon
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- the two mobs live in a survival world
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set midnight -> 42000 Set minecraft:overworld to time marker minecraft:midnight
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 84.5 -60 78.5 0 30 -> 1 Teleported Dev to 84.500000, -60.000000, 78.500000
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /summon wondrouswilds:woodpecker 84 -60 84 -> 1 Summoned new Woodpecker
+[10:06:30] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /summon wondrouswilds:firefly 86 -59 84 -> 1 Summoned new Firefly
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if entity @e[type=wondrouswilds:woodpecker] -> 1 Test passed. Count: 1
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS woodpecker alive (execute if entity @e[type=wondrouswilds:woodpecker] -> 1 Test passed. Count: 1)
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if entity @e[type=wondrouswilds:firefly] -> 1 Test passed. Count: 1
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS firefly alive (execute if entity @e[type=wondrouswilds:firefly] -> 1 Test passed. Count: 1)
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /time set noon -> 54000 Set minecraft:overworld to time marker minecraft:noon
+[10:06:33] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- strip a hollow log with an axe
+[10:06:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 80.5 -60 77.5 0 30 -> 1 Teleported Dev to 80.500000, -60.000000, 77.500000
+[10:06:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 80 -60 80 wondrouswilds:hollow_oak_log -> 1 Changed the block at 80, -60, 80
+[10:06:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:34] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xminecraft:iron_axe
+[10:06:35] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 80, -60, 80 up holding minecraft:iron_axe -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 80 -60 80 wondrouswilds:hollow_stripped_oak_log -> 1 Test passed
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS axe strips hollow log (execute if block 80 -60 80 wondrouswilds:hollow_stripped_oak_log -> 1 Test passed)
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- polypores go on the side of a log
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 84.5 -60 76.5 0 20 -> 1 Teleported Dev to 84.500000, -60.000000, 76.500000
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill 84 -60 80 86 -58 80 minecraft:birch_log -> 9 Successfully filled 9 block(s)
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:06:36] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:big_polypore
+[10:06:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 84, -59, 80 north holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:37] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 84, -59, 80 north: server placed wondrouswilds:big_polypore (held 1 -> 0)
+[10:06:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 84 -59 79 wondrouswilds:big_polypore -> 1 Test passed
+[10:06:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS big polypore placed on log (execute if block 84 -59 79 wondrouswilds:big_polypore -> 1 Test passed)
+[10:06:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:38] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:small_polypore
+[10:06:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 86, -59, 80 north holding minecraft:air -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 86, -59, 80 north: server placed wondrouswilds:small_polypore (held 1 -> 0)
+[10:06:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if block 86 -59 79 wondrouswilds:small_polypore -> 1 Test passed
+[10:06:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS small polypore placed on log (execute if block 86 -59 79 wondrouswilds:small_polypore -> 1 Test passed)
+[10:06:39] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=wondrouswilds:woodpecker] -> 1 Killed Woodpecker
+[10:06:40] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=wondrouswilds:firefly] -> 1 Killed Firefly
+[10:06:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every item used (2)
+[10:06:41] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 90.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 90.500000
+[10:06:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:lovifier
+[10:06:42] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST useair holding wondrouswilds:lovifier -> Pass[]
+[10:06:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:06:43] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:woodpecker_crest_feather
+[10:06:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST useair holding wondrouswilds:woodpecker_crest_feather -> Pass[]
+[10:06:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:06:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /difficulty normal -> 0 The difficulty did not change; it is already set to Normal
+[10:06:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every spawn egg used (2)
+[10:06:44] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 105.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 105.500000
+[10:06:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 0 -61 102 minecraft:stone -> 1 Changed the block at 0, -61, 102
+[10:06:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:firefly_spawn_egg
+[10:06:45] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 0, -61, 102 up holding wondrouswilds:firefly_spawn_egg -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p if entity @e[type=wondrouswilds:firefly,distance=..16] -> 1 Test passed. Count: 1
+[10:06:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS egg spawns wondrouswilds:firefly (execute at @p if entity @e[type=wondrouswilds:firefly,distance=..16] -> 1 Test passed. Count: 1)
+[10:06:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p run kill @e[type=!minecraft:player,type=!minecraft:item,distance=..16] -> 1 Killed Firefly
+[10:06:46] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 6.5 -60 105.5 180 30 -> 1 Teleported Dev to 6.500000, -60.000000, 105.500000
+[10:06:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /setblock 6 -61 102 minecraft:stone -> 1 Changed the block at 6, -61, 102
+[10:06:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST give 1xwondrouswilds:woodpecker_spawn_egg
+[10:06:47] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST use 6, -61, 102 up holding wondrouswilds:woodpecker_spawn_egg -> Success[swingSource=CLIENT, itemContext=ItemContext[wasItemInteraction=true, heldItemTransformedTo=null]]
+[10:06:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p if entity @e[type=wondrouswilds:woodpecker,distance=..16] -> 1 Test passed. Count: 1
+[10:06:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS egg spawns wondrouswilds:woodpecker (execute at @p if entity @e[type=wondrouswilds:woodpecker,distance=..16] -> 1 Test passed. Count: 1)
+[10:06:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p run kill @e[type=!minecraft:player,type=!minecraft:item,distance=..16] -> 1 Killed Woodpecker
+[10:06:48] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:06:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every entity spawned and briefly fought (2)
+[10:06:49] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 150.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 150.500000
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -6 -61 144 6 -61 156 minecraft:stone -> 169 Successfully filled 169 block(s)
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /fill -6 -60 144 6 -54 156 minecraft:air -> 0 No blocks were filled
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p run kill @e[type=!minecraft:player,distance=..30] -> 0 
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute positioned 0 -60 152 run summon wondrouswilds:firefly ~ ~ ~ -> 1 Summoned new Firefly
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if entity @e[type=wondrouswilds:firefly] -> 1 Test passed. Count: 1
+[10:06:54] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS wondrouswilds:firefly spawned (execute if entity @e[type=wondrouswilds:firefly] -> 1 Test passed. Count: 1)
+[10:06:56] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /damage @e[type=wondrouswilds:firefly,limit=1] 4 minecraft:generic -> 1 Applied 4.0 damage to Firefly
+[10:06:57] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=wondrouswilds:firefly] -> 1 Killed Firefly
+[10:06:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p run kill @e[type=!minecraft:player,distance=..30] -> 0 
+[10:06:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute positioned 0 -60 152 run summon wondrouswilds:woodpecker ~ ~ ~ -> 1 Summoned new Woodpecker
+[10:06:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute if entity @e[type=wondrouswilds:woodpecker] -> 1 Test passed. Count: 1
+[10:06:58] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST PASS wondrouswilds:woodpecker spawned (execute if entity @e[type=wondrouswilds:woodpecker] -> 1 Test passed. Count: 1)
+[10:07:00] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /damage @e[type=wondrouswilds:woodpecker,limit=1] 4 minecraft:generic -> 1 Applied 4.0 damage to Woodpecker
+[10:07:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /kill @e[type=wondrouswilds:woodpecker] -> 1 Killed Woodpecker
+[10:07:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /execute at @p run kill @e[type=!minecraft:player,distance=..30] -> 0 
+[10:07:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:07:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every structure placed (0)
+[10:07:01] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 210.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 210.500000
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- every loot table rolled (60)
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /tp @a 0.5 -60 2.5 180 30 -> 1 Teleported Dev to 0.500000, -60.000000, 2.500000
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/big_polypore -> 1 Dropped 1 [Big Polypore]
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/birch_nest_box -> 1 Dropped 1 [Birch Nest Box]
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_acacia_log -> 1 Dropped 1 [Dead Acacia Log]
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:04] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_acacia_wood -> 1 Dropped 1 [Dead Acacia Wood]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_birch_log -> 1 Dropped 1 [Dead Birch Log]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_birch_wood -> 1 Dropped 1 [Dead Birch Wood]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_crimson_hyphae -> 1 Dropped 1 [Dead Crimson Hyphae]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_crimson_stem -> 1 Dropped 1 [Dead Crimson Stem]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_dark_oak_log -> 1 Dropped 1 [Dead Dark Oak Log]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_dark_oak_wood -> 1 Dropped 1 [Dead Dark Oak Wood]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_jungle_log -> 1 Dropped 1 [Dead Jungle Log]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_jungle_wood -> 1 Dropped 1 [Dead Jungle Wood]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_mangrove_log -> 1 Dropped 1 [Dead Mangrove Log]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_mangrove_wood -> 1 Dropped 1 [Dead Mangrove Wood]
+[10:07:05] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_oak_log -> 1 Dropped 1 [Dead Oak Log]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_oak_wood -> 1 Dropped 1 [Dead Oak Wood]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_spruce_log -> 1 Dropped 1 [Dead Spruce Log]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_spruce_wood -> 1 Dropped 1 [Dead Spruce Wood]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_warped_hyphae -> 1 Dropped 1 [Dead Warped Hyphae]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/dead_warped_stem -> 1 Dropped 1 [Dead Warped Stem]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_acacia_log -> 1 Dropped 1 [Hollow Acacia Log]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_birch_log -> 1 Dropped 1 [Hollow Birch Log]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_crimson_stem -> 1 Dropped 1 [Hollow Crimson Stem]
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:06] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dark_oak_log -> 1 Dropped 1 [Hollow Dark Oak Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_acacia_log -> 1 Dropped 1 [Hollow Dead Acacia Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_birch_log -> 1 Dropped 1 [Hollow Dead Birch Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_crimson_stem -> 1 Dropped 1 [Hollow Dead Crimson Stem]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_dark_oak_log -> 1 Dropped 1 [Hollow Dead Dark Oak Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_jungle_log -> 1 Dropped 1 [Hollow Dead Jungle Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_mangrove_log -> 1 Dropped 1 [Hollow Dead Mangrove Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_oak_log -> 1 Dropped 1 [Hollow Dead Oak Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_spruce_log -> 1 Dropped 1 [Hollow Dead Spruce Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_dead_warped_stem -> 1 Dropped 1 [Hollow Dead Warped Stem]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_jungle_log -> 1 Dropped 1 [Hollow Jungle Log]
+[10:07:07] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_mangrove_log -> 1 Dropped 1 [Hollow Mangrove Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_oak_log -> 1 Dropped 1 [Hollow Oak Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_spruce_log -> 1 Dropped 1 [Hollow Spruce Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_acacia_log -> 1 Dropped 1 [Hollow Stripped Acacia Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_birch_log -> 1 Dropped 1 [Hollow Stripped Birch Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_crimson_stem -> 1 Dropped 1 [Hollow Stripped Crimson Stem]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_dark_oak_log -> 1 Dropped 1 [Hollow Stripped Dark Oak Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_jungle_log -> 1 Dropped 1 [Hollow Stripped Jungle Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_mangrove_log -> 1 Dropped 1 [Hollow Stripped Mangrove Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_oak_log -> 1 Dropped 1 [Hollow Stripped Oak Log]
+[10:07:08] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_spruce_log -> 1 Dropped 1 [Hollow Stripped Spruce Log]
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_stripped_warped_stem -> 1 Dropped 1 [Hollow Stripped Warped Stem]
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/hollow_warped_stem -> 1 Dropped 1 [Hollow Warped Stem]
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/orange_birch_leaves -> 0 Dropped 0 items
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/pink_violet -> 1 Dropped 1 [Pink Violet]
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/potted_pink_violet -> 2 Dropped 2 items
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 2 Removed 2 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/potted_purple_violet -> 2 Dropped 2 items
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 2 Removed 2 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/potted_red_violet -> 2 Dropped 2 items
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 2 Removed 2 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/potted_white_violet -> 2 Dropped 2 items
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 2 Removed 2 item(s) from player Dev
+[10:07:09] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/purple_violet -> 1 Dropped 1 [Violet]
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/red_birch_leaves -> 0 Dropped 0 items
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/red_violet -> 1 Dropped 1 [Red Violet]
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/small_polypore -> 1 Dropped 1 [Small Polypore]
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/white_violet -> 1 Dropped 1 [White Violet]
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 1 Removed 1 item(s) from player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:blocks/yellow_birch_leaves -> 0 Dropped 0 items
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /loot give @a loot wondrouswilds:entities/woodpecker -> 0 Dropped 0 items
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST /clear @a -> 0 No items were found on player Dev
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST --- --- end
+[10:07:10] [Render thread/INFO] [hi.PlayerScript/]: HIDDENTEST script finished: 72 pass, 0 fail
+[10:07:10] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST script result 72 pass, 0 fail
+[10:07:10] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST RESULT PASS (0 fail lines)
+[10:07:10] [Render thread/INFO] [hi.HiddenTest/]: HIDDENTEST done
+[10:07:10] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[10:07:10] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[10:07:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[10:07:10] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[10:07:10] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[10:07:10] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[10:07:10] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:overworld
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_end
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[hiddentest]'/minecraft:the_nether
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[10:07:11] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:07:11] [Render thread/INFO] [ne.ne.fm.lo.FMLLoader/]: Closing FML Loader 366d7033
+[10:07:11] [Render thread/INFO] [ne.ne.fm.ModLoader/]: Clearing ModLoader
+
+[Incubating] Problems report is available at: ../WondrousWilds_26.2/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 4m 6s
+15 actionable tasks: 1 executed, 14 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.1/userguide/configuration_cache_enabling.html
