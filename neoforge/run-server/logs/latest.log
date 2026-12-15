@@ -1,0 +1,61 @@
+[11Dec2026 09:55:41.164] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.263, --fml.neoFormVersion, 20240808.144430, --nogui]
+[11Dec2026 09:55:41.171] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 21.0.2+13-LTS-58
+[11Dec2026 09:55:41.175] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.2 by Oracle Corporation; OS Windows 10 arch amd64 version 10.0
+[11Dec2026 09:55:41.396] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[11Dec2026 09:55:41.482] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/MIles/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[11Dec2026 09:55:42.480] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[11Dec2026 09:55:42.485] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		GeckoLib 4 4.9.3 (geckolib)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.263 (neoforge)
+		Wondrous Wilds 1.1.7.6 (wondrouswilds)
+[11Dec2026 09:55:45.335] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[11Dec2026 09:55:45.378] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, ., --nogui]
+[11Dec2026 09:55:45.604] [main/WARN] [mixin/]: Reference map 'wondrouswilds.refmap.json' for wondrouswilds.mixins.json could not be read. If this is a development environment you can ignore this message
+[11Dec2026 09:55:45.605] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[11Dec2026 09:55:47.553] [main/WARN] [oshi.driver.windows.perfmon.PerfmonDisabled/]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
+[11Dec2026 09:55:47.849] [main/WARN] [oshi.util.platform.windows.PerfDataUtil/]: Failed to add PDH Counter: \Paging File(_Total)\% Usage, Error code: 0xC0000BB8
+[11Dec2026 09:55:47.850] [main/WARN] [oshi.util.platform.windows.PerfCounterQueryHandler/]: Failed to add counter for PDH counter: \Paging File(_Total)\% Usage
+[11Dec2026 09:55:47.851] [main/WARN] [oshi.util.platform.windows.PerfCounterQuery/]: Disabling further attempts to query Paging File.
+[11Dec2026 09:55:52.257] [main/WARN] [oshi.util.platform.windows.WmiQueryHandler/]: COM exception: Invalid Query: SELECT PERCENTUSAGE FROM Win32_PerfRawData_PerfOS_PagingFile
+[11Dec2026 09:55:52.341] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[11Dec2026 09:56:02.004] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11Dec2026 09:56:02.006] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11Dec2026 09:56:02.010] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11Dec2026 09:56:02.012] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11Dec2026 09:56:02.013] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11Dec2026 09:56:02.124] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.263, for MC 1.21.1
+[11Dec2026 09:56:02.304] [modloading-sync-worker/INFO] [wondrouswilds/]: Wondrous Wilds initializing!
+[11Dec2026 09:56:02.448] [modloading-sync-worker/INFO] [wondrouswilds/]: Wondrous Wilds initialized and ready!
+[11Dec2026 09:56:02.884] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11Dec2026 09:56:02.956] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/../WondrousWilds_1.21.1/neoforge/build/moddev/artifacts/neoforge-21.1.263.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[11Dec2026 09:56:02.956] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/../WondrousWilds_1.21.1/neoforge/build/moddev/artifacts/neoforge-21.1.263.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[11Dec2026 09:56:03.741] [main/INFO] [net.minecraft.server.Main/]: No existing world data, creating new world
+[11Dec2026 09:56:03.749] [main/ERROR] [net.minecraft.server.dedicated.DedicatedServerProperties/]: No key layers in MapLike[{}]
+[11Dec2026 09:56:04.523] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1354 recipes
+[11Dec2026 09:56:04.865] [main/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1468 advancements
+[11Dec2026 09:56:05.423] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.21.1
+[11Dec2026 09:56:05.423] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[11Dec2026 09:56:05.423] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[11Dec2026 09:56:05.424] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[11Dec2026 09:56:05.519] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:34819
+[11Dec2026 09:56:05.632] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[11Dec2026 09:56:05.681] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11Dec2026 09:56:05.681] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[11Dec2026 09:56:05.682] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[11Dec2026 09:56:05.682] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[11Dec2026 09:56:05.734] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "recipecheck_world_54356"
+[11Dec2026 09:56:06.238] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[11Dec2026 09:56:06.262] [worldgen/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[11Dec2026 09:56:06.437] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 199 ms
+[11Dec2026 09:56:06.437] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (0.741s)! For help, type "help"
+[11Dec2026 09:56:06.476] [Server thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [wondrouswilds]
+[11Dec2026 09:56:06.485] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[11Dec2026 09:57:09.195] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[/127.0.0.1:60402] logged in with entity id 1 at (-7.5, -60.0, -8.5)
+[11Dec2026 09:57:09.427] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[11Dec2026 09:57:24.690] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[11Dec2026 09:57:24.691] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
